@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+  <title>To-Do List — MVC</title>
+  <link rel="stylesheet" href="MVC/views/css/style.css" />
+</head>
+
+<body>
+
+  <div class="card">
+
+    <!-- Cabeçalho -->
+    <header>
+      <h1>To-Do List</h1>
+      <span class="mvc-badge">MVC</span>
+    </header>
+
+    <!-- Campo para adicionar tarefa -->
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="Adicionar nova tarefa..." />
+      <button onclick="controller.add()">+ Adicionar</button>
+    </div>
+
+    <!-- Contadores -->
+    <div class="stats">
+      <div class="stat"><div id="totalCount">0</div><div>total</div></div>
+      <div class="stat"><div id="pendingCount">0</div><div>pendentes</div></div>
+      <div class="stat"><div id="doneCount">0</div><div>concluídas</div></div>
+    </div>
+
+    <!-- Lista -->
+    <div id="taskList">
+      <div id="emptyMsg">Nenhuma tarefa ainda.</div>
+    </div>
+
+  </div>
+
+  <!-- JS SEMPRE NO FINAL -->
+  <script src="MVC/views/js/lista.js"></script>
+
+</body>
+</html>
